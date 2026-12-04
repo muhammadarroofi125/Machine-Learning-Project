@@ -4,10 +4,9 @@ Mini Project Machine Learning — komparasi Decision Tree, Random Forest, dan Su
 
 ## Pemeriksaan hasil
 
-1. Buka laporan/Laporan_Telco_Final.pdf atau sunting DOCX dengan nama yang sama.
+1. Buka laporan/202343500311.pdf atau sunting DOCX dengan nama yang sama.
 2. Notebook notebooks/Telco_Customer_Churn_Prediction.ipynb memuat keluaran. Sel 61–65 melanjutkan persiapan data, 66–69 menjalankan pemodelan, 70–71 mengevaluasi, dan 72–73 memeriksa paket aplikasi.
-3. Bahan demo dan catatan pembicara tersedia pada presentasi/Presentasi_Telco_Final.pptx.
-4. results/metrics/cv_summary.csv memuat perbandingan 13 baris termasuk pembanding. holdout.json hanya untuk pemenang yang dipilih sebelumnya.
+3. results/metrics/cv_summary.csv memuat perbandingan 13 baris termasuk pembanding. holdout.json hanya untuk pemenang yang dipilih sebelumnya.
 
 ## Streamlit di Windows
 
