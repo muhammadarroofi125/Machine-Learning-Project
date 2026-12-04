@@ -1,0 +1,10 @@
+﻿Atribut,Kategori,Total,Churn,Non-Churn,Churn Rate (%)
+Contract,Month-to-month,3102,1326,1776,42.7466
+Contract,One year,1173,130,1043,11.0827
+Contract,Two year,1359,39,1320,2.8698
+PaperlessBilling,No,2303,369,1934,16.0226
+PaperlessBilling,Yes,3331,1126,2205,33.8037
+PaymentMethod,Bank transfer (automatic),1244,201,1043,16.1576
+PaymentMethod,Credit card (automatic),1213,181,1032,14.9217
+PaymentMethod,Electronic check,1891,865,1026,45.743
+PaymentMethod,Mailed check,1286,248,1038,19.2846

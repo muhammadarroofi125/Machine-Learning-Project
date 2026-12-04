@@ -1,0 +1,5 @@
+﻿Atribut,Kategori,Total,Churn,Non-Churn,Churn Rate (%)
+TenureGroup,0-12 bulan,1737,822,915,47.323
+TenureGroup,13-24 bulan,818,234,584,28.6064
+TenureGroup,25-48 bulan,1290,261,1029,20.2326
+TenureGroup,49-72 bulan,1789,178,1611,9.9497

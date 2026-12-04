@@ -1,0 +1,42 @@
+{
+    "dataset_name": "Telco-Customer-Churn.csv",
+    "dataset_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+    "split_method": "Stratified Train-Test Split",
+    "random_state": 42,
+    "test_size": 0.2,
+    "shuffle": true,
+    "stratified": true,
+    "total_samples": 7043,
+    "train_samples": 5634,
+    "test_samples": 1409,
+    "candidate_features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "target_column": "Churn",
+    "target_mapping": {
+        "No": 0,
+        "Yes": 1
+    },
+    "planned_cv_folds": 5,
+    "common_profiles": 12,
+    "split_indices_sha256": "8588bc3b2116ccfb8f27848611f17fae2387556f027497e630ea8d9aec514c6e",
+    "sklearn_version": "1.6.1"
+}

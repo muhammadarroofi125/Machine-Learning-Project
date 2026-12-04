@@ -1,0 +1,44 @@
+﻿Atribut,Kategori,Jumlah,Persentase (%)
+gender,Male,2833,50.284
+gender,Female,2801,49.716
+SeniorCitizen,0,4714,83.6706
+SeniorCitizen,1,920,16.3294
+Partner,No,2905,51.5619
+Partner,Yes,2729,48.4381
+Dependents,No,3955,70.1988
+Dependents,Yes,1679,29.8012
+PhoneService,Yes,5075,90.0781
+PhoneService,No,559,9.9219
+MultipleLines,No,2685,47.6571
+MultipleLines,Yes,2390,42.421
+MultipleLines,No phone service,559,9.9219
+InternetService,Fiber optic,2483,44.0717
+InternetService,DSL,1937,34.3805
+InternetService,No,1214,21.5477
+OnlineSecurity,No,2797,49.645
+OnlineSecurity,Yes,1623,28.8072
+OnlineSecurity,No internet service,1214,21.5477
+OnlineBackup,No,2442,43.344
+OnlineBackup,Yes,1978,35.1083
+OnlineBackup,No internet service,1214,21.5477
+DeviceProtection,No,2472,43.8765
+DeviceProtection,Yes,1948,34.5758
+DeviceProtection,No internet service,1214,21.5477
+TechSupport,No,2771,49.1835
+TechSupport,Yes,1649,29.2687
+TechSupport,No internet service,1214,21.5477
+StreamingTV,No,2226,39.5101
+StreamingTV,Yes,2194,38.9421
+StreamingTV,No internet service,1214,21.5477
+StreamingMovies,No,2217,39.3504
+StreamingMovies,Yes,2203,39.1019
+StreamingMovies,No internet service,1214,21.5477
+Contract,Month-to-month,3102,55.0586
+Contract,Two year,1359,24.1214
+Contract,One year,1173,20.82
+PaperlessBilling,Yes,3331,59.1232
+PaperlessBilling,No,2303,40.8768
+PaymentMethod,Electronic check,1891,33.5641
+PaymentMethod,Mailed check,1286,22.8257
+PaymentMethod,Bank transfer (automatic),1244,22.0802
+PaymentMethod,Credit card (automatic),1213,21.53

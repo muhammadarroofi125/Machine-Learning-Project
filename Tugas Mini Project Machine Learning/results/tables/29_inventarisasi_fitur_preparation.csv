@@ -1,0 +1,20 @@
+﻿Atribut,Tipe Data Awal,Jenis Fitur,Jumlah Nilai Unik Valid,Jumlah Nilai Kosong,Rencana Transformasi
+gender,object,Kategorikal,2,0,One-Hot Encoding
+SeniorCitizen,int64,Kategorikal,2,0,One-Hot Encoding
+Partner,object,Kategorikal,2,0,One-Hot Encoding
+Dependents,object,Kategorikal,2,0,One-Hot Encoding
+tenure,int64,Numerik,73,0,Imputasi jika diperlukan; standardisasi untuk SVM
+PhoneService,object,Kategorikal,2,0,One-Hot Encoding
+MultipleLines,object,Kategorikal,3,0,One-Hot Encoding
+InternetService,object,Kategorikal,3,0,One-Hot Encoding
+OnlineSecurity,object,Kategorikal,3,0,One-Hot Encoding
+OnlineBackup,object,Kategorikal,3,0,One-Hot Encoding
+DeviceProtection,object,Kategorikal,3,0,One-Hot Encoding
+TechSupport,object,Kategorikal,3,0,One-Hot Encoding
+StreamingTV,object,Kategorikal,3,0,One-Hot Encoding
+StreamingMovies,object,Kategorikal,3,0,One-Hot Encoding
+Contract,object,Kategorikal,3,0,One-Hot Encoding
+PaperlessBilling,object,Kategorikal,2,0,One-Hot Encoding
+PaymentMethod,object,Kategorikal,4,0,One-Hot Encoding
+MonthlyCharges,float64,Numerik,1489,0,Imputasi jika diperlukan; standardisasi untuk SVM
+TotalCharges,object,Numerik,5275,8,Konversi numerik; imputasi kontekstual; standardisasi untuk SVM

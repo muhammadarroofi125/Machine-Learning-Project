@@ -1,0 +1,4 @@
+﻿Kelompok Data,Total Observasi,Non-Churn,Churn,Non-Churn (%),Churn (%),Rasio Imbalance
+Dataset Awal,7043,5174,1869,73.463,26.537,2.7683
+Data Latih,5634,4139,1495,73.4647,26.5353,2.7686
+Data Uji,1409,1035,374,73.4564,26.5436,2.7674

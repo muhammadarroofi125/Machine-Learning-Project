@@ -1,0 +1,33 @@
+﻿Pengujian,Berhasil,Status
+Masukan valid dipertahankan,True,BERHASIL
+Pelanggan tanpa telepon dan internet valid,True,BERHASIL
+Normalisasi masukan numerik berbentuk teks,True,BERHASIL
+Peringatan kewajaran tidak menolak data,True,BERHASIL
+Nilai valid di luar rentang observasi dipertahankan,True,BERHASIL
+Data masukan tidak mengalami perubahan,True,BERHASIL
+Tenure negatif,True,BERHASIL
+Tenure bukan bilangan bulat,True,BERHASIL
+Tenure kosong,True,BERHASIL
+MonthlyCharges negatif,True,BERHASIL
+MonthlyCharges tak hingga,True,BERHASIL
+MonthlyCharges kosong,True,BERHASIL
+TotalCharges negatif,True,BERHASIL
+TotalCharges masih kosong setelah cleaning,True,BERHASIL
+SeniorCitizen di luar kategori,True,BERHASIL
+Kategori kontrak tidak dikenal,True,BERHASIL
+Kategori gender kosong,True,BERHASIL
+MultipleLines tidak sesuai,True,BERHASIL
+PhoneService tidak sesuai,True,BERHASIL
+InternetService tidak sesuai,True,BERHASIL
+Konsistensi OnlineSecurity,True,BERHASIL
+Konsistensi OnlineBackup,True,BERHASIL
+Konsistensi DeviceProtection,True,BERHASIL
+Konsistensi TechSupport,True,BERHASIL
+Konsistensi StreamingTV,True,BERHASIL
+Konsistensi StreamingMovies,True,BERHASIL
+Kolom wajib tidak tersedia,True,BERHASIL
+Kolom target tambahan ditolak,True,BERHASIL
+Urutan kolom tidak sesuai ditolak,True,BERHASIL
+Pipeline melakukan imputasi kontekstual,True,BERHASIL
+Pipeline melakukan imputasi median cadangan,True,BERHASIL
+Serialisasi pipeline cleaning dan validation,True,BERHASIL

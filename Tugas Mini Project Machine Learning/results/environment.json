@@ -1,0 +1,9 @@
+{
+    "Python": "3.13.18",
+    "Pandas": "2.2.3",
+    "NumPy": "2.4.6",
+    "Matplotlib": "3.10.0",
+    "Seaborn": "0.13.2",
+    "Scikit-learn": "1.6.1",
+    "Joblib": "1.6.0"
+}

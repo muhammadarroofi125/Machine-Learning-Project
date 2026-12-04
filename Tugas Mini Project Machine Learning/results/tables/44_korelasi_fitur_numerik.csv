@@ -1,0 +1,6 @@
+﻿Atribut,tenure,MonthlyCharges,TotalCharges,TotalServices,AverageMonthlySpending
+tenure,1.0,0.2567,0.829698,0.450628,0.2576
+MonthlyCharges,0.2567,1.0,0.654117,0.82317,0.994646
+TotalCharges,0.829698,0.654117,1.0,0.745695,0.653971
+TotalServices,0.450628,0.82317,0.745695,1.0,0.818232
+AverageMonthlySpending,0.2576,0.994646,0.653971,0.818232,1.0

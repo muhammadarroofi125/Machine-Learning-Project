@@ -1,0 +1,95 @@
+﻿Skenario,Fitur,Kategori,Indikator
+A,gender,Female,gender_Female
+A,gender,Male,gender_Male
+A,SeniorCitizen,0,SeniorCitizen_0
+A,SeniorCitizen,1,SeniorCitizen_1
+A,Partner,No,Partner_No
+A,Partner,Yes,Partner_Yes
+A,Dependents,No,Dependents_No
+A,Dependents,Yes,Dependents_Yes
+A,PhoneService,No,PhoneService_No
+A,PhoneService,Yes,PhoneService_Yes
+A,MultipleLines,No,MultipleLines_No
+A,MultipleLines,No phone service,MultipleLines_No phone service
+A,MultipleLines,Yes,MultipleLines_Yes
+A,InternetService,DSL,InternetService_DSL
+A,InternetService,Fiber optic,InternetService_Fiber optic
+A,InternetService,No,InternetService_No
+A,OnlineSecurity,No,OnlineSecurity_No
+A,OnlineSecurity,No internet service,OnlineSecurity_No internet service
+A,OnlineSecurity,Yes,OnlineSecurity_Yes
+A,OnlineBackup,No,OnlineBackup_No
+A,OnlineBackup,No internet service,OnlineBackup_No internet service
+A,OnlineBackup,Yes,OnlineBackup_Yes
+A,DeviceProtection,No,DeviceProtection_No
+A,DeviceProtection,No internet service,DeviceProtection_No internet service
+A,DeviceProtection,Yes,DeviceProtection_Yes
+A,TechSupport,No,TechSupport_No
+A,TechSupport,No internet service,TechSupport_No internet service
+A,TechSupport,Yes,TechSupport_Yes
+A,StreamingTV,No,StreamingTV_No
+A,StreamingTV,No internet service,StreamingTV_No internet service
+A,StreamingTV,Yes,StreamingTV_Yes
+A,StreamingMovies,No,StreamingMovies_No
+A,StreamingMovies,No internet service,StreamingMovies_No internet service
+A,StreamingMovies,Yes,StreamingMovies_Yes
+A,Contract,Month-to-month,Contract_Month-to-month
+A,Contract,One year,Contract_One year
+A,Contract,Two year,Contract_Two year
+A,PaperlessBilling,No,PaperlessBilling_No
+A,PaperlessBilling,Yes,PaperlessBilling_Yes
+A,PaymentMethod,Bank transfer (automatic),PaymentMethod_Bank transfer (automatic)
+A,PaymentMethod,Credit card (automatic),PaymentMethod_Credit card (automatic)
+A,PaymentMethod,Electronic check,PaymentMethod_Electronic check
+A,PaymentMethod,Mailed check,PaymentMethod_Mailed check
+B,gender,Female,gender_Female
+B,gender,Male,gender_Male
+B,SeniorCitizen,0,SeniorCitizen_0
+B,SeniorCitizen,1,SeniorCitizen_1
+B,Partner,No,Partner_No
+B,Partner,Yes,Partner_Yes
+B,Dependents,No,Dependents_No
+B,Dependents,Yes,Dependents_Yes
+B,PhoneService,No,PhoneService_No
+B,PhoneService,Yes,PhoneService_Yes
+B,MultipleLines,No,MultipleLines_No
+B,MultipleLines,No phone service,MultipleLines_No phone service
+B,MultipleLines,Yes,MultipleLines_Yes
+B,InternetService,DSL,InternetService_DSL
+B,InternetService,Fiber optic,InternetService_Fiber optic
+B,InternetService,No,InternetService_No
+B,OnlineSecurity,No,OnlineSecurity_No
+B,OnlineSecurity,No internet service,OnlineSecurity_No internet service
+B,OnlineSecurity,Yes,OnlineSecurity_Yes
+B,OnlineBackup,No,OnlineBackup_No
+B,OnlineBackup,No internet service,OnlineBackup_No internet service
+B,OnlineBackup,Yes,OnlineBackup_Yes
+B,DeviceProtection,No,DeviceProtection_No
+B,DeviceProtection,No internet service,DeviceProtection_No internet service
+B,DeviceProtection,Yes,DeviceProtection_Yes
+B,TechSupport,No,TechSupport_No
+B,TechSupport,No internet service,TechSupport_No internet service
+B,TechSupport,Yes,TechSupport_Yes
+B,StreamingTV,No,StreamingTV_No
+B,StreamingTV,No internet service,StreamingTV_No internet service
+B,StreamingTV,Yes,StreamingTV_Yes
+B,StreamingMovies,No,StreamingMovies_No
+B,StreamingMovies,No internet service,StreamingMovies_No internet service
+B,StreamingMovies,Yes,StreamingMovies_Yes
+B,Contract,Month-to-month,Contract_Month-to-month
+B,Contract,One year,Contract_One year
+B,Contract,Two year,Contract_Two year
+B,PaperlessBilling,No,PaperlessBilling_No
+B,PaperlessBilling,Yes,PaperlessBilling_Yes
+B,PaymentMethod,Bank transfer (automatic),PaymentMethod_Bank transfer (automatic)
+B,PaymentMethod,Credit card (automatic),PaymentMethod_Credit card (automatic)
+B,PaymentMethod,Electronic check,PaymentMethod_Electronic check
+B,PaymentMethod,Mailed check,PaymentMethod_Mailed check
+B,TenureGroup,0-12,TenureGroup_0-12
+B,TenureGroup,13-24,TenureGroup_13-24
+B,TenureGroup,25-48,TenureGroup_25-48
+B,TenureGroup,49+,TenureGroup_49+
+B,HasAutoPayment,0,HasAutoPayment_0
+B,HasAutoPayment,1,HasAutoPayment_1
+B,HasInternet,0,HasInternet_0
+B,HasInternet,1,HasInternet_1

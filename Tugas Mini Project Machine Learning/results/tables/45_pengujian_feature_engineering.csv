@@ -1,0 +1,13 @@
+﻿Pengujian,Berhasil,Status
+Batas TenureGroup sesuai,True,BERHASIL
+Seluruh metode pembayaran dipetakan dengan benar,True,BERHASIL
+Kepemilikan internet dipetakan dengan benar,True,BERHASIL
+Penghitungan TotalServices sesuai,True,BERHASIL
+Rasio biaya dan tenure nol ditangani dengan benar,True,BERHASIL
+Data masukan dan fitur asli tidak berubah,True,BERHASIL
+Skenario tanpa fitur tambahan berhasil,True,BERHASIL
+Nama dan urutan fitur hasil sesuai,True,BERHASIL
+Skema dan urutan kolom tidak valid ditolak,True,BERHASIL
+Masukan tenure negatif ditolak,True,BERHASIL
+Integrasi ketiga komponen berhasil,True,BERHASIL
+Serialisasi pipeline berhasil,True,BERHASIL

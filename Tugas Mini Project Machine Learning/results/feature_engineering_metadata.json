@@ -1,0 +1,161 @@
+{
+    "status": "demonstrated_on_training_data",
+    "dataset_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+    "split_indices_sha256": "8588bc3b2116ccfb8f27848611f17fae2387556f027497e630ea8d9aec514c6e",
+    "module": "telco_features.py",
+    "module_sha256": "7146620c3b0b229821ca120e3ccfc7d951f8841d2417283b49d3714d592c2ca1",
+    "transformer": "TelcoFeatureEngineer",
+    "training_samples": 5634,
+    "feature_scenarios": {
+        "original": {
+            "enabled": false,
+            "feature_count": 19,
+            "numerical_features": [
+                "tenure",
+                "MonthlyCharges",
+                "TotalCharges"
+            ],
+            "categorical_features": [
+                "gender",
+                "SeniorCitizen",
+                "Partner",
+                "Dependents",
+                "PhoneService",
+                "MultipleLines",
+                "InternetService",
+                "OnlineSecurity",
+                "OnlineBackup",
+                "DeviceProtection",
+                "TechSupport",
+                "StreamingTV",
+                "StreamingMovies",
+                "Contract",
+                "PaperlessBilling",
+                "PaymentMethod"
+            ]
+        },
+        "engineered": {
+            "enabled": true,
+            "feature_count": 24,
+            "numerical_features": [
+                "tenure",
+                "MonthlyCharges",
+                "TotalCharges",
+                "TotalServices",
+                "AverageMonthlySpending"
+            ],
+            "categorical_features": [
+                "gender",
+                "SeniorCitizen",
+                "Partner",
+                "Dependents",
+                "PhoneService",
+                "MultipleLines",
+                "InternetService",
+                "OnlineSecurity",
+                "OnlineBackup",
+                "DeviceProtection",
+                "TechSupport",
+                "StreamingTV",
+                "StreamingMovies",
+                "Contract",
+                "PaperlessBilling",
+                "PaymentMethod",
+                "TenureGroup",
+                "HasAutoPayment",
+                "HasInternet"
+            ]
+        }
+    },
+    "original_features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "additional_features": [
+        "TenureGroup",
+        "HasAutoPayment",
+        "HasInternet",
+        "TotalServices",
+        "AverageMonthlySpending"
+    ],
+    "feature_definitions": {
+        "TenureGroup": {
+            "groups": [
+                "0-12",
+                "13-24",
+                "25-48",
+                "49+"
+            ],
+            "upper_group_open_ended": true
+        },
+        "HasAutoPayment": {
+            "positive_categories": [
+                "Bank transfer (automatic)",
+                "Credit card (automatic)"
+            ]
+        },
+        "HasInternet": {
+            "positive_categories": [
+                "DSL",
+                "Fiber optic"
+            ]
+        },
+        "TotalServices": {
+            "components": [
+                "PhoneService",
+                "InternetService",
+                "OnlineSecurity",
+                "OnlineBackup",
+                "DeviceProtection",
+                "TechSupport",
+                "StreamingTV",
+                "StreamingMovies"
+            ],
+            "theoretical_range": [
+                0,
+                8
+            ],
+            "multiple_lines_counted": false
+        },
+        "AverageMonthlySpending": {
+            "formula": "TotalCharges / tenure",
+            "zero_tenure_value": 0.0,
+            "zero_tenure_value_is_sentinel": true,
+            "zero_tenure_observations": 8,
+            "historical_analysis_positive_tenure_only": true
+        }
+    },
+    "missing_values_in_new_features": 0,
+    "all_new_numerical_values_finite": true,
+    "redundancy": {
+        "method": "Pearson correlation",
+        "exploratory_threshold": 0.8,
+        "spending_monthly_charges_correlation": 0.9946458109959573,
+        "features_removed": []
+    },
+    "tests": {
+        "total": 12,
+        "passed": 12
+    },
+    "target_used_for_feature_construction": false,
+    "test_set_used_for_feature_selection": false,
+    "final_feature_selection_completed": false,
+    "classifier_trained": false
+}

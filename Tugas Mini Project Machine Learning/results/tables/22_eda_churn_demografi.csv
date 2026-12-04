@@ -1,0 +1,9 @@
+﻿Atribut,Kategori,Total,Churn,Non-Churn,Churn Rate (%)
+gender,Female,2801,746,2055,26.6333
+gender,Male,2833,749,2084,26.4384
+SeniorCitizen,0,4714,1117,3597,23.6954
+SeniorCitizen,1,920,378,542,41.087
+Partner,No,2905,952,1953,32.7711
+Partner,Yes,2729,543,2186,19.8974
+Dependents,No,3955,1240,2715,31.3527
+Dependents,Yes,1679,255,1424,15.1876

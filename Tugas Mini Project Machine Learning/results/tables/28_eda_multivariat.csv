@@ -1,0 +1,10 @@
+﻿Contract,InternetService,Total,Churn,Non-Churn,Churn Rate (%)
+Month-to-month,DSL,973,309,664,31.7575
+Month-to-month,Fiber optic,1707,940,767,55.0674
+Month-to-month,No,422,77,345,18.2464
+One year,DSL,452,43,409,9.5133
+One year,Fiber optic,436,81,355,18.578
+One year,No,285,6,279,2.1053
+Two year,DSL,512,10,502,1.9531
+Two year,Fiber optic,340,24,316,7.0588
+Two year,No,507,5,502,0.9862

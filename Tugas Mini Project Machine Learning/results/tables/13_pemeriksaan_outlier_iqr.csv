@@ -1,0 +1,4 @@
+﻿Atribut,Jumlah Valid,Q1,Q3,IQR,Batas Bawah,Batas Atas,Minimum,Maksimum,Jumlah Outlier,Persentase (%)
+tenure,7043,9.0,55.0,46.0,-60.0,124.0,0.0,72.0,0,0.0
+MonthlyCharges,7043,35.5,89.85,54.35,-46.025,171.375,18.25,118.75,0,0.0
+TotalCharges,7032,401.45,3794.738,3393.288,-4688.481,8884.669,18.8,8684.8,0,0.0

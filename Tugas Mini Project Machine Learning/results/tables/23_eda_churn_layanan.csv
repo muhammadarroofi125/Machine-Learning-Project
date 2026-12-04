@@ -1,0 +1,27 @@
+﻿Atribut,Kategori,Total,Churn,Non-Churn,Churn Rate (%)
+PhoneService,No,559,135,424,24.1503
+PhoneService,Yes,5075,1360,3715,26.798
+MultipleLines,No,2685,672,2013,25.0279
+MultipleLines,No phone service,559,135,424,24.1503
+MultipleLines,Yes,2390,688,1702,28.7866
+InternetService,DSL,1937,362,1575,18.6887
+InternetService,Fiber optic,2483,1045,1438,42.0862
+InternetService,No,1214,88,1126,7.2488
+OnlineSecurity,No,2797,1173,1624,41.9378
+OnlineSecurity,No internet service,1214,88,1126,7.2488
+OnlineSecurity,Yes,1623,234,1389,14.4177
+OnlineBackup,No,2442,980,1462,40.131
+OnlineBackup,No internet service,1214,88,1126,7.2488
+OnlineBackup,Yes,1978,427,1551,21.5875
+DeviceProtection,No,2472,963,1509,38.9563
+DeviceProtection,No internet service,1214,88,1126,7.2488
+DeviceProtection,Yes,1948,444,1504,22.7926
+TechSupport,No,2771,1157,1614,41.7539
+TechSupport,No internet service,1214,88,1126,7.2488
+TechSupport,Yes,1649,250,1399,15.1607
+StreamingTV,No,2226,737,1489,33.1087
+StreamingTV,No internet service,1214,88,1126,7.2488
+StreamingTV,Yes,2194,670,1524,30.5378
+StreamingMovies,No,2217,745,1472,33.604
+StreamingMovies,No internet service,1214,88,1126,7.2488
+StreamingMovies,Yes,2203,662,1541,30.0499

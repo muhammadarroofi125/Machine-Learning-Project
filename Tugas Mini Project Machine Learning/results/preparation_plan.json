@@ -1,0 +1,107 @@
+{
+    "status": "planned",
+    "dataset_name": "Telco-Customer-Churn.csv",
+    "dataset_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+    "split_indices_sha256": "8588bc3b2116ccfb8f27848611f17fae2387556f027497e630ea8d9aec514c6e",
+    "train_samples": 5634,
+    "test_samples": 1409,
+    "target_column": "Churn",
+    "target_mapping": {
+        "No": 0,
+        "Yes": 1
+    },
+    "original_features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "tenure",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "numerical_features": [
+        "tenure",
+        "MonthlyCharges",
+        "TotalCharges"
+    ],
+    "categorical_features": [
+        "gender",
+        "SeniorCitizen",
+        "Partner",
+        "Dependents",
+        "PhoneService",
+        "MultipleLines",
+        "InternetService",
+        "OnlineSecurity",
+        "OnlineBackup",
+        "DeviceProtection",
+        "TechSupport",
+        "StreamingTV",
+        "StreamingMovies",
+        "Contract",
+        "PaperlessBilling",
+        "PaymentMethod"
+    ],
+    "feature_scenarios": {
+        "original": {
+            "feature_engineering": false,
+            "raw_feature_count": 19
+        },
+        "engineered": {
+            "feature_engineering": true,
+            "raw_feature_count": 24,
+            "new_features": [
+                "TenureGroup",
+                "HasAutoPayment",
+                "HasInternet",
+                "TotalServices",
+                "AverageMonthlySpending"
+            ]
+        }
+    },
+    "missing_value_strategy": {
+        "TotalCharges": "Convert to numeric; consider zero imputation when tenure equals zero",
+        "fallback": "To be finalized in Step 3.2"
+    },
+    "duplicate_strategy": "Retain observations with different customer IDs",
+    "outlier_strategy": "No automatic removal of valid observations",
+    "categorical_encoding": "OneHotEncoder",
+    "numerical_scaling": {
+        "Decision Tree": false,
+        "Random Forest": false,
+        "SVM": true
+    },
+    "imbalance_strategy": {
+        "method": "class_weight",
+        "candidates": [
+            null,
+            "balanced"
+        ],
+        "resampling": false
+    },
+    "evaluation": {
+        "random_state": 42,
+        "test_size": 0.2,
+        "cv_method": "StratifiedKFold",
+        "cv_folds": 5,
+        "primary_metric": "f1",
+        "positive_class": 1,
+        "tuning_method": "RandomizedSearchCV",
+        "n_iter": 10
+    },
+    "pipeline_required": true,
+    "fit_transformations_inside_cv": true,
+    "test_used_for_model_selection": false
+}

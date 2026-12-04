@@ -1,0 +1,5 @@
+﻿Atribut,tenure,MonthlyCharges,TotalCharges,Churn
+tenure,1.0,0.2567,0.8294,-0.3456
+MonthlyCharges,0.2567,1.0,0.654,0.198
+TotalCharges,0.8294,0.654,1.0,-0.1948
+Churn,-0.3456,0.198,-0.1948,1.0

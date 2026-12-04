@@ -1,0 +1,18 @@
+﻿Atribut,Jumlah Kategori Valid,Jumlah Kategori Aktual,Jumlah Nilai Tidak Valid
+gender,2,2,0
+SeniorCitizen,2,2,0
+Partner,2,2,0
+Dependents,2,2,0
+PhoneService,2,2,0
+MultipleLines,3,3,0
+InternetService,3,3,0
+Contract,3,3,0
+PaperlessBilling,2,2,0
+PaymentMethod,4,4,0
+Churn,2,2,0
+OnlineSecurity,3,3,0
+OnlineBackup,3,3,0
+DeviceProtection,3,3,0
+TechSupport,3,3,0
+StreamingTV,3,3,0
+StreamingMovies,3,3,0

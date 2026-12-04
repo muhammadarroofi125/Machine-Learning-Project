@@ -1,0 +1,7 @@
+﻿Atribut,Kelas,Jumlah Valid,Rata-rata,Median,Standar Deviasi
+tenure,Churn,1495,18.3585,10.0,19.7379
+tenure,Non-Churn,4139,37.5876,38.0,24.1434
+MonthlyCharges,Churn,1495,74.8602,79.95,24.6038
+MonthlyCharges,Non-Churn,4139,61.3432,64.4,31.1354
+TotalCharges,Churn,1495,1564.5879,740.3,1908.8383
+TotalCharges,Non-Churn,4131,2569.6908,1691.9,2342.7389

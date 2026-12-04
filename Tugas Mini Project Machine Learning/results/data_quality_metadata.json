@@ -1,0 +1,134 @@
+{
+    "status": "demonstrated_on_training_data",
+    "dataset_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+    "split_indices_sha256": "8588bc3b2116ccfb8f27848611f17fae2387556f027497e630ea8d9aec514c6e",
+    "training_samples": 5634,
+    "feature_count": 19,
+    "duplicates": {
+        "policy": "retain_distinct_customer_ids",
+        "duplicate_customer_ids": 0,
+        "profile_audit_before": {
+            "Jumlah observasi": 5634,
+            "Kelebihan baris dengan fitur dan target identik": 15,
+            "Kelebihan baris dengan profil fitur identik": 26,
+            "Kelompok profil identik": 22,
+            "Observasi dalam kelompok profil identik": 48,
+            "Kelompok profil dengan target berbeda": 11,
+            "Observasi dalam kelompok dengan target berbeda": 26
+        },
+        "profile_audit_after": {
+            "Jumlah observasi": 5634,
+            "Kelebihan baris dengan fitur dan target identik": 15,
+            "Kelebihan baris dengan profil fitur identik": 26,
+            "Kelompok profil identik": 22,
+            "Observasi dalam kelompok profil identik": 48,
+            "Kelompok profil dengan target berbeda": 11,
+            "Observasi dalam kelompok dengan target berbeda": 26
+        },
+        "rows_removed": 0
+    },
+    "outlier": {
+        "method": "IQR",
+        "multiplier": 1.5,
+        "total_flags": 0,
+        "policy": "no_automatic_removal",
+        "iqr_used_as_input_limit": false
+    },
+    "validation": {
+        "module": "telco_validation.py",
+        "module_sha256": "b603f8d3c21aec270e8b07964745bb5e240dcfbe5ec19ea727ad4b03e3d3f634",
+        "transformer": "TelcoDataValidator",
+        "hard_rules": 26,
+        "invalid_rows": 0,
+        "allowed_categories": {
+            "gender": [
+                "Female",
+                "Male"
+            ],
+            "SeniorCitizen": [
+                0,
+                1
+            ],
+            "Partner": [
+                "No",
+                "Yes"
+            ],
+            "Dependents": [
+                "No",
+                "Yes"
+            ],
+            "PhoneService": [
+                "No",
+                "Yes"
+            ],
+            "MultipleLines": [
+                "No",
+                "Yes",
+                "No phone service"
+            ],
+            "InternetService": [
+                "DSL",
+                "Fiber optic",
+                "No"
+            ],
+            "OnlineSecurity": [
+                "No",
+                "Yes",
+                "No internet service"
+            ],
+            "OnlineBackup": [
+                "No",
+                "Yes",
+                "No internet service"
+            ],
+            "DeviceProtection": [
+                "No",
+                "Yes",
+                "No internet service"
+            ],
+            "TechSupport": [
+                "No",
+                "Yes",
+                "No internet service"
+            ],
+            "StreamingTV": [
+                "No",
+                "Yes",
+                "No internet service"
+            ],
+            "StreamingMovies": [
+                "No",
+                "Yes",
+                "No internet service"
+            ],
+            "Contract": [
+                "Month-to-month",
+                "One year",
+                "Two year"
+            ],
+            "PaperlessBilling": [
+                "No",
+                "Yes"
+            ],
+            "PaymentMethod": [
+                "Bank transfer (automatic)",
+                "Credit card (automatic)",
+                "Electronic check",
+                "Mailed check"
+            ]
+        },
+        "soft_checks": 2,
+        "soft_flags": 0,
+        "unknown_category_policy": "reject",
+        "other_missing_input_policy": "reject",
+        "observed_max_used_as_hard_limit": false,
+        "target_used_for_transformation": false
+    },
+    "tests": {
+        "total": 32,
+        "passed": 32,
+        "integration_pipeline_tested": true
+    },
+    "test_set_used_for_rule_selection": false,
+    "classifier_trained": false
+}

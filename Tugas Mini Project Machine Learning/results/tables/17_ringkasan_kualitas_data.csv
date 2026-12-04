@@ -1,0 +1,12 @@
+﻿Aspek Pemeriksaan,Hasil,Rekomendasi Awal
+Missing value langsung,0.0,Tidak diperlukan penanganan null langsung
+Missing value tersembunyi,11.0,Periksa strategi imputasi TotalCharges
+Duplikasi seluruh baris,0.0,Tidak diperlukan penghapusan
+Duplikasi ID pelanggan,0.0,Pertahankan identitas unik
+Pengulangan profil fitur tambahan,40.0,Pertahankan dan periksa overlap profil
+Kelompok profil dengan label berbeda,18.0,Pertahankan label asli
+Baris dengan outlier IQR,0.0,Tidak diperlukan penghapusan berdasarkan IQR
+Nilai kategori tidak valid,0.0,Pertahankan kategori yang valid
+Nilai numerik negatif,0.0,Pertahankan nilai numerik yang valid
+Ketidaksesuaian antaratribut,0.0,Pertahankan hubungan layanan
+Rasio ketidakseimbangan kelas,2.77,Uji class weight pada data latih

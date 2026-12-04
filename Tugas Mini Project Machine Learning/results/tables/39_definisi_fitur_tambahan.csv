@@ -1,0 +1,6 @@
+﻿Fitur,Sumber,Jenis,Definisi
+TenureGroup,tenure,Kategorikal,"0-12, 13-24, 25-48, 49+"
+HasAutoPayment,PaymentMethod,Kategorikal biner,1 jika pembayaran otomatis; 0 jika tidak
+HasInternet,InternetService,Kategorikal biner,1 jika DSL atau Fiber optic; 0 jika No
+TotalServices,Delapan atribut layanan,Numerik diskrit,Jumlah layanan aktif; rentang 0-8
+AverageMonthlySpending,TotalCharges dan tenure,Numerik kontinu,TotalCharges / tenure; 0 jika tenure nol

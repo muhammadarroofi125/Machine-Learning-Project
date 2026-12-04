@@ -1,0 +1,30 @@
+{
+    "status": "demonstrated_on_training_data",
+    "dataset_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+    "split_indices_sha256": "8588bc3b2116ccfb8f27848611f17fae2387556f027497e630ea8d9aec514c6e",
+    "transformer": "TotalChargesCleaner",
+    "module": "telco_preprocessing.py",
+    "module_sha256": "2be7ef8cf66cf145c7f2e6a3af5f56b9ccb0af83e3e7cc7ecf8beaea4f1ff2ac",
+    "feature": "TotalCharges",
+    "original_dtype": "object",
+    "transformed_dtype": "float64",
+    "training_samples": 5634,
+    "missing_before": 8,
+    "missing_after": 0,
+    "contextual_zero_imputation": {
+        "condition": "Missing TotalCharges and tenure equals zero",
+        "value": 0.0,
+        "observations": 8
+    },
+    "fallback_imputation": {
+        "method": "median",
+        "fit_scope": "Observed valid TotalCharges with positive tenure in the current training fold",
+        "demonstration_median": 1398.125,
+        "observations_used_in_demonstration": 0
+    },
+    "target_used_for_imputation": false,
+    "invalid_input_policy": "reject",
+    "rows_removed": 0,
+    "refit_inside_cross_validation": true,
+    "synthetic_tests_passed": true
+}

@@ -1,0 +1,42 @@
+{
+  "model": "RF",
+  "scenario": "A",
+  "stage": "tuned",
+  "params": {
+    "classifier__class_weight": "balanced",
+    "classifier__max_depth": 9,
+    "classifier__max_features": "sqrt",
+    "classifier__min_samples_leaf": 5,
+    "classifier__n_estimators": 140
+  },
+  "cv_f1": 0.634867729607759,
+  "raw_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "decision": "default predict",
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3",
+    "scipy": "1.17.0"
+  }
+}

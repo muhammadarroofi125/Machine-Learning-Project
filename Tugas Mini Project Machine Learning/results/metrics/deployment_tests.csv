@@ -1,0 +1,10 @@
+kasus,valid,kelas,skor,lulus
+Profil standar,True,1.0,0.8468839255031152,True
+"Masa nol, tagihan kosong",True,1.0,0.9020488709505745,True
+Masa 90 bulan,True,1.0,0.6160889013091464,True
+Penagihan belum tersedia,True,1.0,0.7928908497540795,True
+Tanpa internet,True,0.0,0.2536936835874697,True
+Kategori kontrak asing,False,,,True
+Tagihan negatif,False,,,True
+Total tagihan alfabetis,False,,,True
+Relasi telepon salah,False,,,True
