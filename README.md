@@ -1,6 +1,10 @@
 # Praktikum Machine Learning
 
-Kumpulan latihan Machine Learning semester 7 dengan notebook Python dan hasil eksekusi yang bisa dipelajari kembali.
+Kumpulan latihan Machine Learning semester 7
+
+Nama  : Muhammad Ar Roofi
+NPM   : 202343500311
+Kelas : X7C
 
 ## Pertemuan
 
