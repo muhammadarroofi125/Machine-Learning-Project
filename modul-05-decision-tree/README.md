@@ -1,46 +1,25 @@
-# Modul 5 --- Decision Tree (CART, ID3, dan Pruning)
+# Modul 5 · Decision Tree dan Pre-Pruning
 
-## Deskripsi
+Menguji kedalaman dan minimum sampel leaf, lalu mengevaluasi pohon terpilih.
 
-Folder ini berisi latihan praktikum Modul 5 tentang algoritma Decision
-Tree. Materi membahas struktur pohon keputusan, pengukuran kualitas
-pemisahan data, serta pengendalian kompleksitas pohon.
+## Sumber
 
-## Materi Praktikum
+Pertemuan 5 hlm. 14, 23–25. Modul Machine Learning (160826) §5.11–5.12 Praktikum 1 hlm. 39–40.
 
--   Struktur Decision Tree: root node, internal node, branch, dan leaf.
--   Proses pembentukan pohon secara rekursif.
--   Perhitungan Gini dan Entropy.
--   Information Gain.
--   Perbandingan CART dan ID3.
--   Interpretasi hasil model Decision Tree.
--   Pre-pruning dan post-pruning.
--   Cost-complexity pruning.
--   Evaluasi kedalaman pohon untuk mengendalikan overfitting dan
-    underfitting.
+## Data
 
-## File Praktikum
+Breast Cancer Wisconsin Diagnostic dari scikit-learn. Split 80:20, stratifikasi, seed 42.
 
-Simpan notebook .ipynb, script Python, dataset, dan hasil praktikum di
-folder ini.
+## Menjalankan praktikum
 
-## Tools
+Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
 
--   Python
--   Google Colab
--   pandas
--   scikit-learn
--   Library pendukung visualisasi jika diperlukan
+## Hasil eksekusi
 
-## Cara Menjalankan
+CV 0.932, test 0.895, dan 4 leaf.
 
-1.  Buka notebook di Google Colab.
-2.  Siapkan dataset dan jalankan kode sesuai urutan.
-3.  Periksa perhitungan atau hasil pembentukan pohon.
-4.  Evaluasi model menggunakan data validasi sesuai latihan.
-5.  Tuliskan interpretasi dan kesimpulan.
+Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
-## Hasil Praktikum
+## Batasan
 
-Hasil perhitungan, model, evaluasi, dan kesimpulan tersedia pada
-notebook.
+Hyperparameter dipilih dari CV sesuai slide. Test final hanya dilaporkan untuk konfigurasi terpilih. Cost complexity pruning di folder BAB 5.
