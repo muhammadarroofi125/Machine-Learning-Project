@@ -1,44 +1,25 @@
-# Modul 6 --- KNN dan Naive Bayes
+# Modul 6 · KNN dan Gaussian Naive Bayes
 
-## Deskripsi
+Membandingkan akurasi, waktu fit, dan waktu prediksi, serta menguji k=1–20 lewat CV.
 
-Folder ini berisi latihan praktikum Modul 6 mengenai dua algoritma
-klasifikasi, yaitu K-Nearest Neighbors (KNN) dan Naive Bayes.
+## Sumber
 
-## Materi Praktikum
+Pertemuan 6 hlm. 24–25. Modul Machine Learning (160826), contoh Wine §6.16 hlm. 46–47.
 
--   Konsep dan alur prediksi KNN.
--   Pemilihan nilai k dan majority voting.
--   Perhitungan jarak Euclidean, Manhattan, dan Minkowski.
--   Standardisasi atau scaling fitur.
--   Weighted KNN.
--   Konsep probabilitas pada Naive Bayes.
--   Prior, likelihood, dan posterior.
--   Asumsi independensi bersyarat (naive assumption).
--   Gaussian, Multinomial, dan Bernoulli Naive Bayes.
--   Laplace smoothing.
+## Data
 
-## File Praktikum
+Wine bawaan scikit-learn. Split 80:20 terstratifikasi, seed 42.
 
-Simpan notebook .ipynb, script Python, dataset, dan hasil praktikum di
-folder ini.
+## Menjalankan praktikum
 
-## Tools
+Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
 
--   Python
--   Google Colab
--   pandas dan NumPy
--   scikit-learn
+## Hasil eksekusi
 
-## Cara Menjalankan
+KNN 0.972, GaussianNB 0.972; sweep terbaik k=13.
 
-1.  Buka notebook menggunakan Google Colab.
-2.  Siapkan dataset sesuai latihan.
-3.  Jalankan preprocessing dan perhitungan atau pelatihan model.
-4.  Periksa hasil prediksi dan evaluasi.
-5.  Tuliskan kesimpulan berdasarkan hasil praktikum.
+Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
-## Hasil Praktikum
+## Batasan
 
-Hasil perhitungan jarak, prediksi KNN, atau probabilitas Naive Bayes
-dicantumkan pada notebook sesuai latihan.
+Waktu adalah median 15 pengukuran dan dapat berbeda menurut mesin. Tugas Breast Cancer dan teks spam ada di BAB 6.
