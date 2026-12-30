@@ -1,39 +1,25 @@
-# Modul 2 --- Workflow Machine Learning
+# Modul 2 · Workflow dan Bias–Variance
 
-## Deskripsi
+Mendiagnosis pengaruh kedalaman Decision Tree dari learning curve dengan peran train, validation, dan test yang terpisah.
 
-Folder ini berisi latihan praktikum Modul 2 mengenai alur kerja
-pengembangan model Machine Learning, mulai dari memahami masalah hingga
-mengevaluasi hasil model.
+## Sumber
 
-## Materi Praktikum
+Pertemuan 2 hlm. 14–25. Modul Machine Learning (160826), §2.12–2.13 hlm. 20–21.
 
--   Alur kerja (workflow) Machine Learning.
--   Tahapan CRISP-DM.
--   Pembagian data untuk pelatihan dan evaluasi.
--   Konsep bias dan variance.
--   Underfitting dan overfitting.
--   Pemilihan model berdasarkan hasil validasi.
+## Data
 
-## File Praktikum
+Simulasi make_classification, 1.000 sampel, 10 fitur, 6 informatif, kelas 80:20, seed 42.
 
-Simpan notebook .ipynb, script .py, dataset, dan dokumentasi hasil
-praktikum di folder ini.
+## Menjalankan praktikum
 
-## Tools
+Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
 
--   Python
--   Google Colab
--   Library pengolahan data dan Machine Learning sesuai latihan
+## Hasil eksekusi
 
-## Cara Menjalankan
+Depth None mendapat akurasi validasi 0.887 dan test 0.880.
 
-1.  Buka notebook menggunakan Google Colab.
-2.  Siapkan dataset dan jalankan tahapan sesuai urutan praktikum.
-3.  Perhatikan pembagian data serta proses pelatihan dan validasi.
-4.  Catat hasil dan kesimpulan pada notebook.
+Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
-## Hasil Praktikum
+## Batasan
 
-Dokumentasi proses dan hasil pengerjaan tersedia pada file praktikum di
-folder ini.
+Diagnosis dibuat pada dataset simulasi. Studi kasus enam fase CRISP-DM ada di folder BAB 2.
