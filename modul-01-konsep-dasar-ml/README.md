@@ -1,38 +1,25 @@
-# Modul 1 --- Konsep Dasar Machine Learning
+# Modul 1 · Konsep Dasar Machine Learning
 
-## Deskripsi
+Memahami fitur, target dan paradigma belajar melalui klasifikasi Iris.
 
-Folder ini berisi latihan praktikum Modul 1 mengenai konsep dasar
-Machine Learning, yaitu proses pembelajaran mesin dari data untuk
-mengenali pola dan menghasilkan prediksi atau keputusan.
+## Sumber
 
-## Materi Praktikum
+Pertemuan 1 hlm. 23–25. Modul Machine Learning (160826) §1.10 hlm. 14–15.
 
--   Pengertian dan konsep dasar Machine Learning.
--   Supervised learning dan unsupervised learning.
--   Klasifikasi dan regresi.
--   Data, fitur (feature), dan target (label).
--   Contoh penerapan Machine Learning.
+## Data
 
-## File Praktikum
+Iris bawaan scikit-learn, dengan empat pengukuran sepal dan petal serta tiga label spesies.
 
-Simpan notebook Google Colab (.ipynb), script Python (.py), dataset
-pendukung, dan hasil praktikum yang diwajibkan dosen di folder ini.
+## Menjalankan praktikum
 
-## Tools
+Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
 
--   Python
--   Google Colab
--   Library Python sesuai kebutuhan latihan
+## Hasil eksekusi
 
-## Cara Menjalankan
+KNN k=3 memperoleh akurasi 1.000 pada 30 data uji.
 
-1.  Buka notebook .ipynb menggunakan Google Colab atau Jupyter Notebook.
-2.  Siapkan dataset yang digunakan.
-3.  Jalankan sel kode secara berurutan.
-4.  Periksa hasil eksekusi dan kesimpulan praktikum.
+Sebanyak 3 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
-## Hasil Praktikum
+## Batasan
 
-Hasil dan kesimpulan dicantumkan pada notebook sesuai instruksi modul
-dan dosen.
+Akurasi berasal dari satu split kecil. Notebook awal dipertahankan di folder ini.
