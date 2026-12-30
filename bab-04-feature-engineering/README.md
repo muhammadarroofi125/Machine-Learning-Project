@@ -1,4 +1,4 @@
-# BAB 4 · Perbandingan Teknik Seleksi Fitur
+# Latihan BAB 4 · Perbandingan Teknik Seleksi Fitur
 
 Membandingkan fitur yang terpilih oleh filter, wrapper, dan embedded.
 
@@ -10,9 +10,9 @@ Modul Machine Learning (160826), §4.16 Praktikum 1 hlm. 34. Pipeline Titanic ad
 
 Breast Cancer dari scikit-learn sebagai dataset klasifikasi pilihan yang diizinkan. Seleksi dilakukan pada bagian train.
 
-## Menjalankan praktikum
+## Menjalankan latihan
 
-[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-04-feature-engineering/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-04-feature-engineering/Latihan.ipynb) atau lihat [notebook di GitHub](Latihan.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 

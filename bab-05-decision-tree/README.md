@@ -1,4 +1,4 @@
-# BAB 5 · Cost Complexity Pruning
+# Latihan BAB 5 · Cost Complexity Pruning
 
 Menguji pengaruh ccp_alpha terhadap akurasi dan jumlah leaf.
 
@@ -10,9 +10,9 @@ Modul Machine Learning (160826), §5.12 Praktikum 2 hlm. 40–41. Pemilihan lewa
 
 Breast Cancer dengan split dan seed identik dengan Modul 5. Daftar alpha diambil dari cost_complexity_pruning_path pada train.
 
-## Menjalankan praktikum
+## Menjalankan latihan
 
-[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-05-decision-tree/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-05-decision-tree/Latihan.ipynb) atau lihat [notebook di GitHub](Latihan.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 

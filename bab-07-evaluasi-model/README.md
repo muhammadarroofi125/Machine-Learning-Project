@@ -1,4 +1,4 @@
-# BAB 7 · Perbandingan Tiga Model dengan Stratified CV
+# Latihan BAB 7 · Perbandingan Tiga Model dengan Stratified CV
 
 Menilai rata-rata F1 dan stabilitas Logistic Regression, Decision Tree, dan KNN pada lipatan yang sama.
 
@@ -10,9 +10,9 @@ Modul Machine Learning (160826), §7.12–7.13 Praktikum 2, hlm. 53–54. Lapora
 
 Dataset sintetis pada §7.12, 1.000 sampel, 10 fitur, target 70:30, seed 42. Contoh Praktikum 2 memakai X dan y dari bagian tersebut.
 
-## Menjalankan praktikum
+## Menjalankan latihan
 
-[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-07-evaluasi-model/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-07-evaluasi-model/Latihan.ipynb) atau lihat [notebook di GitHub](Latihan.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 

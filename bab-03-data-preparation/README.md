@@ -1,4 +1,4 @@
-# BAB 3 · Mean Imputation dan KNN Imputer
+# Latihan BAB 3 · Mean Imputation dan KNN Imputer
 
 Mengukur selisih F1 saat satu model menerima dua strategi imputasi yang berbeda.
 
@@ -10,9 +10,9 @@ Modul Machine Learning (160826), §3.10 Praktikum 1 hlm. 27. Praktikum 2 tentang
 
 Simulasi make_classification dengan 2.000 sampel, delapan fitur, dan kelas 95:5. Missing value disisipkan acak pada 5% sel dengan seed 42.
 
-## Menjalankan praktikum
+## Menjalankan latihan
 
-[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-03-data-preparation/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-03-data-preparation/Latihan.ipynb) atau lihat [notebook di GitHub](Latihan.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
