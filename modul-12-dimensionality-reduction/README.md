@@ -12,13 +12,11 @@ Digits dari scikit-learn, 64 fitur intensitas piksel dan 10 kelas. Dataset diizi
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/modul-12-dimensionality-reduction/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
 PCA 90% menghasilkan 31 komponen, akurasi 0.947; tanpa PCA 0.972.
-
-Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
 ## Batasan
 

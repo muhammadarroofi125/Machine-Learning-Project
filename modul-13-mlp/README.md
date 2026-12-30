@@ -12,13 +12,11 @@ Digits bawaan scikit-learn, dengan train/validation/test terstratifikasi. Fitur 
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/modul-13-mlp/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
 Arsitektur (128, 64, 32) terpilih; pelatihan berhenti pada epoch 33, val_loss minimum pada epoch 28, dan akurasi test 0.975.
-
-Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
 ## Batasan
 

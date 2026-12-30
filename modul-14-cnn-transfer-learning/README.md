@@ -12,14 +12,12 @@ CIFAR-10 resmi dari Keras. Ambil 500 citra per kelas dari train resmi, kemudian 
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook dan jalankan semua sel. Runtime GPU opsional. Koneksi ke URL dataset dan bobot Keras diperlukan pada eksekusi pertama. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/modul-14-cnn-transfer-learning/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan. Runtime GPU opsional. Koneksi diperlukan untuk mengambil CIFAR-10 dan bobot MobileNetV2.
 
 ## Hasil eksekusi
 
 Akurasi test CNN dari nol 0.521; MobileNetV2 frozen 0.852. Pelatihan tercepat pada pengukuran ini adalah CNN dari nol.
 
-Sebanyak 6 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
-
 ## Batasan
 
-Pakai 6 epoch untuk tiap head/model sebagai anggaran eksperimen yang sama. Ukuran input berbeda sesuai model, 32×32 untuk CNN dan 160×160 untuk MobileNetV2. Angka waktu bergantung perangkat serta mencakup satu kali ekstraksi fitur train dan validation pada MobileNetV2.
+Pakai 6 epoch untuk tiap head/model sebagai anggaran eksperimen yang sama. Ukuran input berbeda sesuai model, 32×32 untuk CNN dan 160×160 untuk MobileNetV2. Waktu pada tabel diukur dengan CPU, bergantung pada perangkat, serta mencakup satu kali ekstraksi fitur train dan validation pada MobileNetV2.

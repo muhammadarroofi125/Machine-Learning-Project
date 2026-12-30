@@ -12,13 +12,11 @@ Breast Cancer dengan split dan seed identik dengan Modul 5. Daftar alpha diambil
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/bab-05-decision-tree/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
 Alpha 0.005275; leaf 19 → 7; akurasi test 0.930.
-
-Sebanyak 3 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
 ## Batasan
 

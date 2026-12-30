@@ -12,13 +12,11 @@ Breast Cancer dari scikit-learn. Evaluasi memakai semua fitur, sedangkan visuali
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/modul-09-support-vector-machine/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
 Kernel linear memperoleh F1 CV 0.981 dan F1 test 0.986.
-
-Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
 ## Batasan
 

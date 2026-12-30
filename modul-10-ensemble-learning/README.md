@@ -12,13 +12,11 @@ Wine dari scikit-learn, mengikuti contoh BAB 9. Split terstratifikasi 80:20 dipa
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/modul-10-ensemble-learning/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
 Random Forest memperoleh F1 macro CV 0.979; OOB tertinggi pada 100 pohon.
-
-Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
 ## Batasan
 

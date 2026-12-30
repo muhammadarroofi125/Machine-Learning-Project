@@ -12,14 +12,12 @@ Titanic dari seaborn-data, sesuai materi. Hanya lima kolom yang diperlukan dibac
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/modul-04-feature-engineering/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
 F1 semua fitur 0.697; F1 fitur terpilih 0.697.
 
-Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
-
 ## Batasan
 
-k=5 ditetapkan sebelum evaluasi. Perbandingan SelectKBest, RFE, dan Lasso dari BAB 4 ada di folder BAB. Notebook awal dan CSV pengguna dipertahankan.
+k=5 ditetapkan sebelum evaluasi. Perbandingan SelectKBest, RFE, dan Lasso dari BAB 4 ada di folder BAB.

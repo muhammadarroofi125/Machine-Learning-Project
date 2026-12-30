@@ -32,10 +32,6 @@ Pertemuan 15 berisi mini project dan berada di luar lingkup kumpulan latihan ini
 - [BAB 6 · KNN, GaussianNB, dan klasifikasi spam](bab-06-knn-naive-bayes/README.md)
 - [BAB 7 · Perbandingan tiga model dengan Stratified CV](bab-07-evaluasi-model/README.md)
 
-## Menjalankan notebook
+## Menjalankan praktikum di Google Colab
 
-Gunakan Praktikum.ipynb yang dirujuk oleh README tiap folder. Di Google Colab, buka atau unggah notebook lalu pilih **Runtime → Run all**. Instruksi dataset dan dependensi khusus tercantum per modul. Modul 4 dan 14 membutuhkan koneksi untuk mengambil data atau bobot publik pada eksekusi pertama.
-
-Untuk pengujian lokal, buat virtual environment dengan Python 3.12, pasang dependensi dari [requirements.txt](requirements.txt), dan gunakan kernel Python dari environment proyek. Notebook menggunakan NumPy, pandas, Matplotlib, scikit-learn, serta imbalanced-learn atau TensorFlow pada praktikum yang memerlukannya.
-
-Lihat [pemetaan sumber dan soal](MAPPING_TUGAS.md) serta [status pengujian dan penyimpanan](PROGRESS.md).
+Pilih modul, lalu klik **Buka di Google Colab** pada README. Jalankan sel dari atas ke bawah dan baca hasilnya sebelum melanjutkan. Petunjuk dataset dan dependensi khusus tersedia di tiap modul. Modul 4 dan 14 mengambil data atau bobot model publik saat pertama kali dijalankan.

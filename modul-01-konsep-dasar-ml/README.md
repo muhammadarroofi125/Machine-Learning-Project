@@ -12,14 +12,12 @@ Iris bawaan scikit-learn, dengan empat pengukuran sepal dan petal serta tiga lab
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/modul-01-konsep-dasar-ml/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
 KNN k=3 memperoleh akurasi 1.000 pada 30 data uji.
 
-Sebanyak 3 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
-
 ## Batasan
 
-Akurasi berasal dari satu split kecil. Notebook awal dipertahankan di folder ini.
+Akurasi berasal dari satu split kecil.

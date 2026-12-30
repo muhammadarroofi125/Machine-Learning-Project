@@ -12,13 +12,11 @@ Breast Cancer Wisconsin Diagnostic dari load_breast_cancer di scikit-learn. Labe
 
 ## Menjalankan praktikum
 
-Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
+[Buka di Google Colab](https://colab.research.google.com/github/muhammadarroofi125/Machine-Learning-Project/blob/main/modul-07-evaluasi-model/Praktikum.ipynb) atau lihat [notebook di GitHub](Praktikum.ipynb). Jalankan sel secara berurutan.
 
 ## Hasil eksekusi
 
 Logistic Regression mendapat F1 CV tertinggi 0.986; Logistic Regression memiliki 1 false negative malignant pada split uji.
-
-Sebanyak 5 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
 ## Batasan
 
