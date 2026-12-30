@@ -34,6 +34,6 @@ CSV IBM: https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/T
 
 Dua skenario dan tiga algoritma diuji pada lima lipatan yang sama dengan seed 42. Sepuluh kandidat per pencarian. RF A dengan 19 fitur asli memperoleh F1 CV 0,6349 dan F1 uji 0,6295. Data uji hanya untuk evaluasi akhir. Parameter, waktu, skor per kandidat dan lipatan, serta keputusan sebelum evaluasi tersedia di results/metrics.
 
-Folder results/tables berisi 52 tabel. results/figures berisi grafik dan tangkapan layar. model berisi pipeline siap pakai beserta metadata. deployment/app.py menggunakan skema yang sama dan tidak menyimpan profil ke disk. Catatan final ada di akhir PROGRESS.md.
+Folder results/tables berisi 52 tabel. results/figures berisi grafik dan tangkapan layar. model berisi pipeline siap pakai beserta metadata. deployment/app.py menggunakan skema yang sama dan tidak menyimpan profil ke disk.
 
-Arsip pribadi ini berisi materi kuliah, identitas akademik, serta hasil per baris. Untuk publikasi repositori, ikuti GITHUB_GUIDELINES.md, terutama pemilihan berkas dan hak distribusi.
+Arsip pribadi ini berisi materi kuliah, identitas akademik, serta hasil per baris.
