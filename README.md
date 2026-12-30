@@ -1,59 +1,41 @@
-# Machine-Learning-Project
-**Praktikum Machine Learning**
-Repository ini berisi kumpulan latihan praktikum mata kuliah Machine Learning, Modul 1 sampai Modul 15, serta project akhir.
+# Praktikum Machine Learning
 
-**Identitas Mahasiswa**
-- Nama           : Muhammad Ar Roofi
-- NPM            : 202343500311
-- Kelas          : X7C
-- Program Studi  : Teknik Informatika
-- Mata Kuliah    : Machine Learning
-- Dosen Pengampu : Nurfidah Dwitiyanti M.Si.
-- Universitas    : Universitas Indraprasta PGRI
+Kumpulan latihan Machine Learning semester 7 dengan notebook Python dan hasil eksekusi yang bisa dipelajari kembali.
 
-**Daftar Modul**
+## Pertemuan
 
-Modul 1
-Konsep Dasar Machine Learning
-[Belum/Selesai]
+| Modul | Praktikum |
+|---|---|
+| 01 | [Konsep dasar dan Iris](modul-01-konsep-dasar-ml/README.md) |
+| 02 | [Workflow dan bias–variance](modul-02-workflow-ml/README.md) |
+| 03 | [Data preparation](modul-03-data-preparation/README.md) |
+| 04 | [Feature engineering dan pipeline](modul-04-feature-engineering/README.md) |
+| 05 | [Decision Tree](modul-05-decision-tree/README.md) |
+| 06 | [KNN dan Naive Bayes](modul-06-knn-naive-bayes/README.md) |
+| 07 | [Evaluasi model](modul-07-evaluasi-model/README.md) |
+| 08 | Sumber Pertemuan 8 belum tersedia |
+| 09 | [Support Vector Machine](modul-09-support-vector-machine/README.md) |
+| 10 | [Ensemble Learning](modul-10-ensemble-learning/README.md) |
+| 11 | [Clustering](modul-11-clustering/README.md) |
+| 12 | [Reduksi dimensi](modul-12-dimensionality-reduction/README.md) |
+| 13 | [Multi-Layer Perceptron](modul-13-mlp/README.md) |
+| 14 | [CNN dan transfer learning](modul-14-cnn-transfer-learning/README.md) |
 
-Modul 2
-Workflow Machine Learning
-[Belum/Selesai]
+Pertemuan 15 berisi mini project dan berada di luar lingkup kumpulan latihan ini.
 
-Modul 3
-Data Preparation
-[Belum/Selesai]
+## Latihan tambahan modul utama
 
-Modul 4
-Feature Engineering dan Pipeline
-[Belum/Selesai]
+- [BAB 2 · Studi kasus enam fase CRISP-DM](bab-02-workflow-ml/README.md)
+- [BAB 3 · Mean imputation dan KNN Imputer](bab-03-data-preparation/README.md)
+- [BAB 4 · Perbandingan teknik seleksi fitur](bab-04-feature-engineering/README.md)
+- [BAB 5 · Cost complexity pruning](bab-05-decision-tree/README.md)
+- [BAB 6 · KNN, GaussianNB, dan klasifikasi spam](bab-06-knn-naive-bayes/README.md)
+- [BAB 7 · Perbandingan tiga model dengan Stratified CV](bab-07-evaluasi-model/README.md)
 
-Modul 5
-Decision Tree
-[Belum/Selesai]
+## Menjalankan notebook
 
-Modul 6
-KNN dan Naive Bayes
-[Belum/Selesai]
+Gunakan Praktikum.ipynb yang dirujuk oleh README tiap folder. Di Google Colab, buka atau unggah notebook lalu pilih **Runtime → Run all**. Instruksi dataset dan dependensi khusus tercantum per modul. Modul 4 dan 14 membutuhkan koneksi untuk mengambil data atau bobot publik pada eksekusi pertama.
 
-Modul 7
-Evaluasi Model Klasifikasi
-[Belum/Selesai]
+Untuk pengujian lokal, buat virtual environment dengan Python 3.12, pasang dependensi dari [requirements.txt](requirements.txt), dan gunakan kernel Python dari environment proyek. Notebook menggunakan NumPy, pandas, Matplotlib, scikit-learn, serta imbalanced-learn atau TensorFlow pada praktikum yang memerlukannya.
 
-Tools yang Digunakan
-- Python
-- Google Colab
-- pandas
-- NumPy
-- Matplotlib
-- scikit-learn
-
-Cara Menggunakan
-1. Pilih folder modul yang ingin diperiksa.
-2. Buka file notebook .ipynb.
-3. Baca penjelasan, jalankan kode, dan periksa hasilnya.
-4. Siapkan dataset yang diperlukan sesuai petunjuk pada notebook.
-
-Catatan :
-Setiap folder modul berisi latihan sesuai materi praktikum. Library dan dataset yang diperlukan dapat berbeda sesuai latihan yang dikerjakan.
+Lihat [pemetaan sumber dan soal](MAPPING_TUGAS.md) serta [status pengujian dan penyimpanan](PROGRESS.md).
