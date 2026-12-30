@@ -3,7 +3,9 @@
 Kumpulan latihan Machine Learning semester 7
 
 Nama  : Muhammad Ar Roofi
+
 NPM   : 202343500311
+
 Kelas : X7C
 
 ## Pertemuan
