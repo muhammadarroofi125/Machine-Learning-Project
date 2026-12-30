@@ -1,48 +1,25 @@
-# Modul 7 --- Evaluasi Model Klasifikasi
+# Modul 7 · Evaluasi Model Klasifikasi
 
-## Deskripsi
+Membandingkan Logistic Regression dan Decision Tree dengan metrik, kurva, dan validasi silang yang sama. Menentukan model ketika biaya false negative lebih tinggi.
 
-Folder ini berisi latihan praktikum Modul 7 mengenai evaluasi performa
-model klasifikasi. Evaluasi digunakan untuk memahami ketepatan prediksi
-serta jenis kesalahan yang dihasilkan model.
+## Sumber
 
-## Materi Praktikum
+Pertemuan 7, hlm. 23–25, serta Modul Machine Learning (160826), BAB 7 §7.13 Praktikum 1, hlm. 54.
 
--   Pembagian data train, validation, dan test.
--   Confusion Matrix: True Positive (TP), True Negative (TN), False
-    Positive (FP), dan False Negative (FN).
--   Accuracy, Precision, Recall, dan F1-Score.
--   F-beta untuk memberikan bobot berbeda pada precision dan recall.
--   Pengaruh ketidakseimbangan kelas terhadap accuracy.
--   Pemilihan threshold.
--   ROC Curve dan ROC-AUC.
--   Precision-Recall Curve dan PR-AUC.
--   Macro, Micro, dan Weighted averaging.
--   Stratified K-Fold Cross-Validation.
--   Evaluasi akhir menggunakan data test.
+## Data
 
-## File Praktikum
+Breast Cancer Wisconsin Diagnostic dari load_breast_cancer di scikit-learn. Label 1 asli mewakili benign dan label 0 malignant. Tabel utama mengikuti pengodean bawaan agar sesuai contoh fungsi metrik; keputusan skrining dihitung juga dengan malignant sebagai kelas positif.
 
-Simpan notebook .ipynb, script Python, dataset, grafik, dan hasil
-praktikum di folder ini.
+## Menjalankan praktikum
 
-## Tools
+Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
 
--   Python
--   Google Colab
--   pandas dan NumPy
--   scikit-learn
--   Matplotlib atau library visualisasi sesuai kebutuhan
+## Hasil eksekusi
 
-## Cara Menjalankan
+Logistic Regression mendapat F1 CV tertinggi 0.986; Logistic Regression memiliki 1 false negative malignant pada split uji.
 
-1.  Buka notebook di Google Colab.
-2.  Siapkan dataset dan model yang akan dievaluasi.
-3.  Jalankan proses evaluasi sesuai urutan praktikum.
-4.  Periksa confusion matrix, metrik, dan kurva evaluasi.
-5.  Tuliskan interpretasi hasil serta kesimpulan.
+Sebanyak 5 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
-## Hasil Praktikum
+## Batasan
 
-Metrik evaluasi, visualisasi, dan pembahasan hasil model dicantumkan
-pada notebook.
+Skor bergantung pada split dan konfigurasi ini. Analisis malignant adalah konteks latihan klasifikasi, tanpa validasi klinis.
