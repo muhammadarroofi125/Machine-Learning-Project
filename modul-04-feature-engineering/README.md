@@ -1,44 +1,25 @@
-# Modul 4 --- Feature Engineering dan Pipeline
+# Modul 4 · Feature Engineering dan Pipeline
 
-## Deskripsi
+Membangun ColumnTransformer untuk Titanic dan membandingkan semua fitur dengan subset terpilih.
 
-Folder ini berisi latihan praktikum Modul 4 mengenai pengolahan dan
-pembentukan fitur agar data lebih siap digunakan oleh model Machine
-Learning.
+## Sumber
 
-## Materi Praktikum
+Pertemuan 4 hlm. 23–25. Modul Machine Learning (160826), §4.16 Praktikum 2 hlm. 34.
 
--   Konsep feature engineering.
--   Seleksi fitur, termasuk pengujian Chi-Square.
--   Transformasi fitur numerik.
--   Encoding fitur kategorikal: nominal dan ordinal.
--   Imputasi nilai yang hilang.
--   Scaling atau standardisasi fitur.
--   Pembentukan fitur baru (feature construction).
--   Penyusunan pipeline preprocessing dan penggunaan ColumnTransformer.
--   Pencegahan data leakage.
+## Data
 
-## File Praktikum
+Titanic dari seaborn-data, sesuai materi. Hanya lima kolom yang diperlukan dibaca. Akses internet dibutuhkan saat memuat data.
 
-Simpan notebook .ipynb, dataset pendukung, script Python, dan
-dokumentasi hasil di folder ini.
+## Menjalankan praktikum
 
-## Tools
+Buka [Praktikum.ipynb](Praktikum.ipynb). Google Colab: unggah notebook, lalu pilih **Runtime → Run all**. Untuk pengujian lokal, gunakan environment proyek dan kernel Python 3.
 
--   Python
--   Google Colab
--   pandas dan NumPy
--   scikit-learn
+## Hasil eksekusi
 
-## Cara Menjalankan
+F1 semua fitur 0.697; F1 fitur terpilih 0.697.
 
-1.  Buka notebook menggunakan Google Colab.
-2.  Siapkan dataset yang digunakan.
-3.  Identifikasi jenis setiap fitur.
-4.  Jalankan preprocessing dan pipeline sesuai urutan latihan.
-5.  Periksa hasil transformasi fitur dan dokumentasikan kesimpulannya.
+Sebanyak 4 sel kode dijalankan berurutan pada Python 3.12 dan struktur notebook diperiksa ulang dengan nbformat.
 
-## Hasil Praktikum
+## Batasan
 
-Hasil seleksi fitur, transformasi, dan preprocessing dicantumkan pada
-notebook.
+k=5 ditetapkan sebelum evaluasi. Perbandingan SelectKBest, RFE, dan Lasso dari BAB 4 ada di folder BAB. Notebook awal dan CSV pengguna dipertahankan.
